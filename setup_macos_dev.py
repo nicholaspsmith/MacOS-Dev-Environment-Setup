@@ -38,7 +38,7 @@ MENU_BAR_APP_REPOS = [
     ('apollo-monitor-menubar', 'https://github.com/nicholaspsmith/apollo-monitor-menubar.git', 'Apollo Monitor.app'),
     ('home-assistant-menubar', 'https://github.com/nicholaspsmith/home-assistant-menubar.git', 'Homestead.app'),
     ('soundchain-menubar', 'https://github.com/nicholaspsmith/soundchain-menubar.git', 'SoundChain.app'),
-    ('major-pane-menubar', 'https://github.com/nicholaspsmith/major-pane-menubar.git', 'Major Pane.app'),
+    ('major-pane', 'https://github.com/nicholaspsmith/major-pane.git', 'Major Pane.app'),
 ]
 # Sunset apps (the site's Crypt) are never installed: Barn, the menu-bar
 # manager macOS 27 made redundant, and the apps Mac Daddy absorbed (Process
