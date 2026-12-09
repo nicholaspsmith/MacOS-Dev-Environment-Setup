@@ -15,7 +15,7 @@ on the frameworks via local `../` SPM paths), then symlinked into
 | App | Repo | Notes |
 |---|---|---|
 | Mac Daddy.app | mac-daddy-menubar | replaced Process Monitor, Media Tracking Killer, Download Recycler and the godot reaper (2026-10-01); needs Downloads access (manual grant); since 1.17.0 also the ⌘Space launcher that was Menu Crane (Accessibility only for ⌘↩ → Spotlight) |
-| VPN & DNS.app | vpn-dns-menubar | Iguanamous: Mullvad/Tailscale/accept-dns state |
+| Iguanamous.app | Iguanamous | Mullvad/Tailscale/accept-dns state |
 | Battery Time.app | battery-time-menubar | |
 | KeyLight.app | keylight-menubar | needs Accessibility (manual grant) |
 | MacRecorder.app | MacRecorder | needs Screen Recording (manual grant) |
@@ -38,7 +38,7 @@ fresh clones lack it).
 
 | Label | Status | Source |
 |---|---|---|
-| com.nicholassmith.mullvad-tailscale-dns | **automated** | vpn-dns-menubar repo (DNS watcher) |
+| com.nicholassmith.mullvad-tailscale-dns | **automated** | Iguanamous repo (DNS watcher) |
 | com.code-sync.agent | **automated** | code-sync's own `install.sh`, in `~/Code/parity/code-sync/` (hourly + at login; ~/Code sync) |
 | com.nicholassmith.code-catalog | **retired by setup** | the fswatch PROJECTS.md watcher; superseded by code-sync, which schedules itself. The code-sync step boots it out and deletes its plist when it finds one |
 | com.nicholassmith.mov-watcher | removed | MOV→MP4 watcher component was dropped 2026-07-14 (never installed anywhere) |
