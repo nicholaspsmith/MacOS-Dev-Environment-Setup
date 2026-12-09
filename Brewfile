@@ -41,7 +41,7 @@ brew "zoxide"            # hooked in .zshrc (z <name>)
 brew "fswatch"           # general file-watching (the code-catalog watcher it
                          # was added for is retired; code-sync schedules itself)
 brew "ffmpeg"            # general media transcoding
-brew "imagemagick"       # vpn-dns-menubar fallback PNG rebuilds
+brew "imagemagick"       # Iguanamous (VPN) fallback PNG rebuilds
 
 ## ── Languages & version managers ────────────────────────────────────────
 brew "nvm"               # lazy-loaded in .zshrc; Node LTS installed by setup script

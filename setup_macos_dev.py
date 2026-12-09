@@ -30,7 +30,7 @@ FRAMEWORK_REPOS = [
 ]
 MENU_BAR_APP_REPOS = [
     ('mac-daddy-menubar', 'https://github.com/nicholaspsmith/mac-daddy-menubar.git', 'Mac Daddy.app'),
-    ('vpn-dns-menubar', 'https://github.com/nicholaspsmith/vpn-dns-menubar.git', 'VPN & DNS.app'),
+    ('Iguanamous', 'https://github.com/nicholaspsmith/Iguanamous.git', 'Iguanamous.app'),
     ('battery-time-menubar', 'https://github.com/nicholaspsmith/battery-time-menubar.git', 'Battery Time.app'),
     ('keylight-menubar', 'https://github.com/nicholaspsmith/keylight-menubar.git', 'KeyLight.app'),
     ('MacRecorder', 'https://github.com/nicholaspsmith/MacRecorder.git', 'MacRecorder.app'),
@@ -785,14 +785,14 @@ class MacOSDevSetup:
         return self.install_cask_app('mullvad-vpn', '/Applications/Mullvad VPN.app', 'Mullvad VPN')
 
     def install_vpn_dns_agent(self):
-        """Install the Mullvad/Tailscale DNS-sync launchd agent from vpn-dns-menubar"""
+        """Install the Mullvad/Tailscale DNS-sync launchd agent from Iguanamous"""
         print("⚙️ Installing VPN/DNS watcher launchd agent...")
 
         label = 'com.nicholassmith.mullvad-tailscale-dns'
-        repo = Path.home() / 'Code' / 'vpn-dns-menubar'
+        repo = Path.home() / 'Code' / 'Iguanamous'
         if not self.clone_or_update_repo(
-                'https://github.com/nicholaspsmith/vpn-dns-menubar.git', repo):
-            self.add_failure("VPN/DNS agent: vpn-dns-menubar clone failed")
+                'https://github.com/nicholaspsmith/Iguanamous.git', repo):
+            self.add_failure("VPN/DNS agent: Iguanamous clone failed")
             return False
 
         watch_script = repo / 'dns-watcher' / 'mullvad-tailscale-dns-sync.sh'
@@ -806,7 +806,7 @@ class MacOSDevSetup:
             if '__SCRIPT__' not in template_text:
                 # Fail loudly if the upstream template convention drifts
                 self.add_failure("VPN/DNS agent: template no longer uses the __SCRIPT__ "
-                                 "placeholder — update this component to match vpn-dns-menubar")
+                                 "placeholder — update this component to match Iguanamous")
                 return False
             os.chmod(watch_script, 0o755)
             launch_agents = Path.home() / 'Library' / 'LaunchAgents'
@@ -954,7 +954,7 @@ class MacOSDevSetup:
             ("VS Code Extensions", "Extension set captured from this machine", self.configure_vscode_extensions),
             ("GitHub CLI & git config", "gh, git identity, git-lfs", self.install_github_cli),
             ("GitHub Authentication", "Sign in to GitHub CLI (interactive)", self.setup_github_cli),
-            ("Menu-bar app suite", "Mac Daddy, VPN & DNS, Battery Time, KeyLight, MacRecorder, Claude Usage, Apollo Monitor, Homestead, SoundChain, Panes", self.install_menu_bar_apps),
+            ("Menu-bar app suite", "Mac Daddy, Iguanamous, Battery Time, KeyLight, MacRecorder, Claude Usage, Apollo Monitor, Homestead, SoundChain, Panes", self.install_menu_bar_apps),
             ("Tailscale", "Tailscale Mac app (needed by VPN/DNS watcher)", self.install_tailscale),
             ("Mullvad VPN", "Mullvad VPN app (needed by VPN/DNS watcher)", self.install_mullvad),
             ("VPN/DNS watcher agent", "Tailscale accept-dns follows Mullvad state (needs both apps above)", self.install_vpn_dns_agent),
