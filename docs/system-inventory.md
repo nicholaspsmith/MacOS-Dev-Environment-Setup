@@ -23,9 +23,9 @@ on the frameworks via local `../` SPM paths), then symlinked into
 | Apollo Monitor.app | apollo-monitor-menubar | Apollo monitor level on the volume keys; needs Accessibility |
 | Homestead.app | home-assistant-menubar | Home Assistant in the menu bar; asks for an HA token |
 | SoundChain.app | soundchain-menubar | Audio Unit effect chain over all system audio; asks for System Audio Recording |
-| Panes.app | panes-menubar | window manager on ⌘⌥ (tiling, grid, edge snapping); needs Accessibility |
+| Major Pane.app | major-pane-menubar | window manager on ⌘⌥ (tiling, grid, edge snapping); needs Accessibility |
 | (framework) | StatusItemKit | shared menu-bar framework + `make-app.sh` + signing |
-| (framework) | HotkeyKit | CGEventTap engine used by KeyLight, Apollo Monitor and Panes |
+| (framework) | HotkeyKit | CGEventTap engine used by KeyLight, Apollo Monitor and Major Pane |
 
 Signing: `StatusItemKit/scripts/setup-signing.sh` creates the stable
 self-signed "StatusItemKit Local Signing" identity once, so TCC grants
